@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: smart-billing-pms
+  datasource:
+    url: jdbc:mysql://localhost:3306/smart_billing_pms
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+  mvc:
+    problemdetails:
+      enabled: true
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
